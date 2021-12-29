@@ -12,9 +12,9 @@ The times were measured by Unitests in python and Junits in java. You can run ou
 
 ![](https://i.imgur.com/y8LXD77.jpg)
 
-![](https://[Imgur](https://imgur.com/wADEXRs)
+![](https://i.imgur.com/wADEXRs.jpg)
 
-![](https://https://imgur.com/cgaG8z0)
+![](https://i.imgur.com/cgaG8z0.jpg)
 
 
 

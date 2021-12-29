@@ -19,11 +19,12 @@ The times were measured by Unitests in python and Junits in java. You can run ou
 
 
 ### **Ex3**
-| graph  | timeOfGetCenter              |Tsp |Save|Load|
+
+| graph  | timeOfGetCenter              |Tsp |Save|Load--|
 | ------------- | --------------------- |----|----|0.310s|
-| 1000  | 815988210 nanoseconds         |----|----|----|
-| 10000  | 960 153 243 170 nanoseconds  |----|----|----|
-| 100000  | timeOut                     |----|----|----|
-| 1000000  | timeOut                    |----|----|----|
+| 1000  | 815988210 nanoseconds         |----|----|------|
+| 10000  | 960 153 243 170 nanoseconds  |----|----|------|
+| 100000  | timeOut                     |----|----|------|
+| 1000000  | timeOut                    |----|----|------|
 
 

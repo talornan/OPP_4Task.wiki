@@ -27,4 +27,14 @@ The times were measured by Unitests in python and Junits in java. You can run ou
 | 100000  | timeOut                     |----|----|------|
 | 1000000  | timeOut                    |----|----|------|
 
+## **Computer specifications**
+
+Device name	DESKTOP-04BDKCA<br />
+Processor	Intel(R) Core(TM) i7-6700HQ CPU @ 2.60GHz   2.59 GHz<br />
+Installed RAM	8.00 GB (7.84 GB usable)<br />
+Device ID	036271DB-75F5-4F2E-A1E4-BC796E345293<br />
+Product ID	00325-96065-66701-AAOEM<br />
+System type	64-bit operating system, x64-based processor<br />
+Pen and touch	No pen or touch input is available for this display<br />
+
 

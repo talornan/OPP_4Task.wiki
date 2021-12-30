@@ -1,4 +1,4 @@
-### **** In These graphs you can see the difference runTime result between Ex2(java) and Ex3(python) on the following algorithms:****
+### ****In These graphs you can see the difference runTime result between Ex2(java) and Ex3(python) on the following algorithms:****
 
 1. Center
 2. Tsp

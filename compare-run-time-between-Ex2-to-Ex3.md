@@ -1,13 +1,13 @@
-### ****These graphs compare results between Ex2(java) and Ex3(python) runtimes on the following algorithms:****
+### **** In These graphs you can see the difference runTime result between Ex2(java) and Ex3(python) on the following algorithms:****
 
-1. Shortest path
+1. Center
 2. Tsp
-3. Center
-4. Save
-5. Load
+3. Shortest path
+4. Load 
+5. Save
 
-The times were measured by Unitests in python and Junits in java. You can run our unitest classes and main.py testing with the other JSON files(A5). Here we compared the larger graphs made by us.
- 
+here you can see the result on a big graph made by us.
+
 ![](https://i.imgur.com/WyT3fsm.jpg)
 
 ![](https://i.imgur.com/y8LXD77.jpg)
